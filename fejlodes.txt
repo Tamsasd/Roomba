@@ -11,3 +11,29 @@ Rayperceptionsensor és camera sensor
 0.006 clean rate
 decision period: 2
 
+RUN_4
+csak camera sensor
+nem kap büntetést ütközésnél
+
+RUN_5
+kap büntetést ütközéskor
+kap büntetést halálkor
+ray perception és camerae sensor
+reward ha teljesen kitakarított
+
+RUN_6
+nem kap büntit ütközéskor
+minden actionnél kap rewardot
+konstans pici bünti
+
+RUN_7
+csempék
+nem kap büntit ütközéskor
+nincs kamera
+
+PRE_1
+Ray Length: 2
+Sphere Cast radius 0.01
+Turn speed: 180
+Move speed: 2
+max-step: 10000

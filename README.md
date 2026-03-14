@@ -1,7 +1,7 @@
 # AI-Powered Roomba Simulation
 
 > A 3D simulation of an autonomous robot vacuum cleaner built in Unity.
-> _This project was originally developed for the "Introduction to Reinforcement Learning" course at the University of Debrecen (2025/26)._
+> _This project was originally developed for the "Introduction to Reinforcement Learning" course at the University of Debrecen (2025/26), thus it may include Hungarian comments._
 
 ![GIF of the working agent](roomba.gif)
 
