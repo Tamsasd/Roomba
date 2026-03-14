@@ -1,0 +1,13 @@
+RUN_1
+Picit futott mert crashelt egyből
+
+RUN_2
+Csak rayperceptionsensor
+0.008 clean rate
+decision period: 5
+
+RUN_3
+Rayperceptionsensor és camera sensor
+0.006 clean rate
+decision period: 2
+

@@ -1,0 +1,65 @@
+{
+    "Roomba": {
+        "checkpoints": [
+            {
+                "steps": 499934,
+                "file_path": "results\\RUN_8\\Roomba\\Roomba-499934.onnx",
+                "reward": -0.019209970720112324,
+                "creation_time": 1763226481.540355,
+                "auxillary_file_paths": [
+                    "results\\RUN_8\\Roomba\\Roomba-499934.pt"
+                ]
+            },
+            {
+                "steps": 999902,
+                "file_path": "results\\RUN_8\\Roomba\\Roomba-999902.onnx",
+                "reward": 0.28710803578142075,
+                "creation_time": 1763229376.993307,
+                "auxillary_file_paths": [
+                    "results\\RUN_8\\Roomba\\Roomba-999902.pt"
+                ]
+            },
+            {
+                "steps": 1499939,
+                "file_path": "results\\RUN_8\\Roomba\\Roomba-1499939.onnx",
+                "reward": 0.38887335975596216,
+                "creation_time": 1763232312.1566312,
+                "auxillary_file_paths": [
+                    "results\\RUN_8\\Roomba\\Roomba-1499939.pt"
+                ]
+            },
+            {
+                "steps": 1999954,
+                "file_path": "results\\RUN_8\\Roomba\\Roomba-1999954.onnx",
+                "reward": 0.47105388179904994,
+                "creation_time": 1763235255.3167913,
+                "auxillary_file_paths": [
+                    "results\\RUN_8\\Roomba\\Roomba-1999954.pt"
+                ]
+            },
+            {
+                "steps": 2268595,
+                "file_path": "results\\RUN_8\\Roomba\\Roomba-2268595.onnx",
+                "reward": 0.4572266956480841,
+                "creation_time": 1763236835.5212994,
+                "auxillary_file_paths": [
+                    "results\\RUN_8\\Roomba\\Roomba-2268595.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 2268595,
+            "file_path": "results\\RUN_8\\Roomba.onnx",
+            "reward": 0.4572266956480841,
+            "creation_time": 1763236835.5212994,
+            "auxillary_file_paths": [
+                "results\\RUN_8\\Roomba\\Roomba-2268595.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.28.0",
+        "torch_version": "1.7.1+cu110"
+    }
+}

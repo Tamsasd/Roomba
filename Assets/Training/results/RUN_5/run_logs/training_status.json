@@ -1,0 +1,38 @@
+{
+    "Roomba": {
+        "checkpoints": [
+            {
+                "steps": 499983,
+                "file_path": "results\\RUN_5\\Roomba\\Roomba-499983.onnx",
+                "reward": 0.10132012848043814,
+                "creation_time": 1763159068.5081792,
+                "auxillary_file_paths": [
+                    "results\\RUN_5\\Roomba\\Roomba-499983.pt"
+                ]
+            },
+            {
+                "steps": 750953,
+                "file_path": "results\\RUN_5\\Roomba\\Roomba-750953.onnx",
+                "reward": null,
+                "creation_time": 1763160546.9353464,
+                "auxillary_file_paths": [
+                    "results\\RUN_5\\Roomba\\Roomba-750953.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 750953,
+            "file_path": "results\\RUN_5\\Roomba.onnx",
+            "reward": null,
+            "creation_time": 1763160546.9353464,
+            "auxillary_file_paths": [
+                "results\\RUN_5\\Roomba\\Roomba-750953.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.28.0",
+        "torch_version": "1.7.1+cu110"
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "Roomba": {
+        "checkpoints": [
+            {
+                "steps": 499958,
+                "file_path": "results\\RUN_7\\Roomba\\Roomba-499958.onnx",
+                "reward": null,
+                "creation_time": 1763216390.7237804,
+                "auxillary_file_paths": [
+                    "results\\RUN_7\\Roomba\\Roomba-499958.pt"
+                ]
+            },
+            {
+                "steps": 999939,
+                "file_path": "results\\RUN_7\\Roomba\\Roomba-999939.onnx",
+                "reward": null,
+                "creation_time": 1763219262.153432,
+                "auxillary_file_paths": [
+                    "results\\RUN_7\\Roomba\\Roomba-999939.pt"
+                ]
+            },
+            {
+                "steps": 1100063,
+                "file_path": "results\\RUN_7\\Roomba\\Roomba-1100063.onnx",
+                "reward": null,
+                "creation_time": 1763219839.2583814,
+                "auxillary_file_paths": [
+                    "results\\RUN_7\\Roomba\\Roomba-1100063.pt"
+                ]
+            },
+            {
+                "steps": 1112505,
+                "file_path": "results\\RUN_7\\Roomba\\Roomba-1112505.onnx",
+                "reward": -0.10613527783102149,
+                "creation_time": 1763237063.156018,
+                "auxillary_file_paths": [
+                    "results\\RUN_7\\Roomba\\Roomba-1112505.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1112505,
+            "file_path": "results\\RUN_7\\Roomba.onnx",
+            "reward": -0.10613527783102149,
+            "creation_time": 1763237063.156018,
+            "auxillary_file_paths": [
+                "results\\RUN_7\\Roomba\\Roomba-1112505.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.28.0",
+        "torch_version": "1.7.1+cu110"
+    }
+}
