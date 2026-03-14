@@ -18,7 +18,7 @@
 - **Engine:** Unity 2022+
 - **AI & Machine Learning:** Unity ML-Agents Toolkit, Neural Networks
 
-## 📦 Dependencies
+## Dependencies
 
 > To respect licensing agreements, third-party 3D models and textures are excluded from this repository.
 > To run the simulation visually as intended, please download the **[Ultimate Interior Pack by Fries and Seagull](https://assetstore.unity.com/packages/3d/props/interior/ultimate-interior-furniture-pack-low-poly-household-kitchen-prop-316897)** and place it inside the `Assets/` directory before opening the scene.
